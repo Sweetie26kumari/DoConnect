@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../DoConnect.Application/DoConnect.Application.csproj" Id="48f115bd-5378-4065-8398-cbd1c41ce1df" />
+  <Project Path="../DoConnect.Domain/DoConnect.Domain.csproj" Id="ec1e45c3-01be-4f5b-b09e-fb434bec595a" />
+  <Project Path="../DoConnect.Infrastucture/DoConnect.Infrastucture.csproj" Id="56e40f06-a413-4e0e-b246-d6dfa4190aa1" />
+  <Project Path="DoConnect1.csproj" />
+</Solution>

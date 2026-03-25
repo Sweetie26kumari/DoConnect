@@ -1,0 +1,17 @@
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\bin\Debug\net10.0\DoConnect.Infrastucture.deps.json
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\bin\Debug\net10.0\DoConnect.Infrastucture.dll
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\bin\Debug\net10.0\DoConnect.Infrastucture.pdb
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\bin\Debug\net10.0\DoConnect.Domain.dll
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\bin\Debug\net10.0\DoConnect.Domain.pdb
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.csproj.AssemblyReference.cache
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.AssemblyInfoInputs.cache
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.AssemblyInfo.cs
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.csproj.CoreCompileInputs.cache
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnec.A48858DB.Up2Date
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.dll
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\refint\DoConnect.Infrastucture.dll
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.pdb
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\ref\DoConnect.Infrastucture.dll
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\bin\Debug\net10.0\DoConnect.Infrastucture.runtimeconfig.json
+C:\Users\KIIT\Documents\Wipro Project\DoConnect.Infrastucture\obj\Debug\net10.0\DoConnect.Infrastucture.genruntimeconfig.cache

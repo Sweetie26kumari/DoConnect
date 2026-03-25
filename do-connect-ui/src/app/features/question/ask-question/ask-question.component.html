@@ -1,0 +1,19 @@
+<div class="container">
+
+  <div class="card">
+    <h2>Ask Question</h2>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+
+      <input formControlName="title" placeholder="Enter title" />
+
+      <textarea formControlName="description" placeholder="Describe your question"></textarea>
+
+      <button class="btn" [disabled]="form.invalid">
+        Submit
+      </button>
+
+    </form>
+  </div>
+
+</div>

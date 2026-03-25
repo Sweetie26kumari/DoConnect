@@ -1,0 +1,18 @@
+<nav class="navbar navbar-dark bg-primary px-4">
+  <a class="navbar-brand fw-bold" routerLink="/questions">🔗 DoConnect</a>
+  <div class="d-flex gap-2">
+    <a class="btn btn-outline-light btn-sm" routerLink="/questions">Questions</a>
+    <ng-container *ngIf="isLoggedIn">
+      <a class="btn btn-outline-light btn-sm" routerLink="/ask">Ask</a>
+      <a class="btn btn-outline-light btn-sm" routerLink="/admin" *ngIf="isAdmin">Admin</a>
+      <button class="btn btn-light btn-sm" (click)="logout()">Logout</button>
+    </ng-container>
+    <ng-container *ngIf="!isLoggedIn">
+      <a class="btn btn-outline-light btn-sm" routerLink="/login">Login</a>
+      <a class="btn btn-light btn-sm" routerLink="/register">Register</a>
+    </ng-container>
+  </div>
+</nav>
+<div class="container mt-4">
+  <router-outlet></router-outlet>
+</div>

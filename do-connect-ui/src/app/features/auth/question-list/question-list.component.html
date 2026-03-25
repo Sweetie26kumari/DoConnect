@@ -1,0 +1,21 @@
+<div class="container">
+
+  <div class="header">
+    <h2>Questions</h2>
+    <a routerLink="/ask" class="btn">Ask Question</a>
+  </div>
+
+  <input [(ngModel)]="searchText" placeholder="Search..." />
+  <button (click)="search()">Search</button>
+
+  <div class="card" *ngFor="let q of questions">
+    <h3>{{ q.title }}</h3>
+    <p>{{ q.description }}</p>
+
+    <div class="footer">
+      <span>{{ q.username }}</span>
+      <a [routerLink]="['/question', q.id]">View</a>
+    </div>
+  </div>
+
+</div>

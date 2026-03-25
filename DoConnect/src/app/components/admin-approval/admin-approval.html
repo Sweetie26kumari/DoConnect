@@ -1,0 +1,46 @@
+<div class="d-flex justify-content-between mb-4">
+  <h3>🛡️ Admin Panel</h3>
+  <div *ngIf="notifications.length > 0" class="badge bg-danger fs-6">
+    🔔 {{ notifications.length }} new notification(s)
+  </div>
+</div>
+
+<div *ngIf="notifications.length > 0" class="alert alert-info">
+  <strong>Notifications:</strong>
+  <ul class="mb-0 mt-1">
+    <li *ngFor="let n of notifications">{{ n }}</li>
+  </ul>
+</div>
+
+<!-- PENDING QUESTIONS -->
+<h5 class="mt-4">❓ Pending Questions ({{ pendingQuestions.length }})</h5>
+<div *ngIf="pendingQuestions.length === 0" class="alert alert-success">No pending questions.</div>
+
+<div *ngFor="let q of pendingQuestions" class="card mb-3 border-warning">
+  <div class="card-body">
+    <h6>{{ q.questionTitle }}</h6>
+    <p class="text-muted">{{ q.questionText }}</p>
+    <small>By: {{ q.user?.username }}</small>
+    <div class="mt-2 d-flex gap-2">
+      <button class="btn btn-success btn-sm" (click)="approveQuestion(q.questionId)">✅ Approve</button>
+      <button class="btn btn-danger btn-sm" (click)="rejectQuestion(q.questionId)">❌ Reject</button>
+      <button class="btn btn-outline-danger btn-sm" (click)="deleteQuestion(q.questionId)">🗑 Delete</button>
+    </div>
+  </div>
+</div>
+
+<!-- PENDING ANSWERS -->
+<h5 class="mt-5">💬 Pending Answers ({{ pendingAnswers.length }})</h5>
+<div *ngIf="pendingAnswers.length === 0" class="alert alert-success">No pending answers.</div>
+
+<div *ngFor="let a of pendingAnswers" class="card mb-3 border-info">
+  <div class="card-body">
+    <p>{{ a.answerText }}</p>
+    <small>By: {{ a.user?.username }} for Question #{{ a.questionId }}</small>
+    <div class="mt-2 d-flex gap-2">
+      <button class="btn btn-success btn-sm" (click)="approveAnswer(a.answerId)">✅ Approve</button>
+      <button class="btn btn-danger btn-sm" (click)="rejectAnswer(a.answerId)">❌ Reject</button>
+      <button class="btn btn-outline-danger btn-sm" (click)="deleteAnswer(a.answerId)">🗑 Delete</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,56 @@
+<div *ngIf="question">
+  <div class="card mb-4 shadow-sm border-primary">
+    <div class="card-body">
+      <h4>{{ question.questionTitle }}</h4>
+      <p>{{ question.questionText }}</p>
+      <div *ngIf="question.images && question.images.length > 0" class="mb-2">
+        <img *ngFor="let img of question.images"
+          [src]="'http://localhost:5000' + img.imagePath"
+          class="img-thumbnail me-2" style="max-height:200px" />
+      </div>
+      <small class="text-muted">Asked by {{ question.user?.username }}</small>
+    </div>
+  </div>
+
+  <h5>💬 Answers ({{ answers.length }})</h5>
+  <div *ngIf="answers.length === 0" class="alert alert-info">No approved answers yet. Be the first!</div>
+
+  <div *ngFor="let a of answers" class="card mb-3">
+    <div class="card-body">
+      <p>{{ a.answerText }}</p>
+      <div *ngIf="a.images && a.images.length > 0">
+        <img *ngFor="let img of a.images"
+          [src]="'http://localhost:5000' + img.imagePath"
+          class="img-thumbnail me-2" style="max-height:150px" />
+      </div>
+      <small class="text-muted">— {{ a.user?.username }} at {{ a.createdAt | date:'short' }}</small>
+    </div>
+  </div>
+
+  <div class="card mt-4 shadow-sm" *ngIf="isLoggedIn">
+    <div class="card-body">
+      <h5>✏️ Your Answer</h5>
+      <div *ngIf="answerError" class="alert alert-danger">{{ answerError }}</div>
+      <div *ngIf="answerSuccess" class="alert alert-success">{{ answerSuccess }}</div>
+      <form (ngSubmit)="submitAnswer()">
+        <div class="mb-3">
+          <textarea class="form-control" rows="4" [(ngModel)]="answerText" name="answerText"
+            placeholder="Write your answer here..." required></textarea>
+        </div>
+        <div class="mb-3">
+          <input type="file" class="form-control" multiple accept="image/*" (change)="onFileChange($event)" />
+        </div>
+        <button type="submit" class="btn btn-success" [disabled]="submitting">
+          {{ submitting ? 'Submitting...' : 'Submit Answer' }}
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div *ngIf="!isLoggedIn" class="alert alert-warning mt-4">
+    <a routerLink="/login">Login</a> to post an answer.
+  </div>
+</div>
+
+<div *ngIf="!question && !loading" class="alert alert-danger">Question not found.</div>
+<div *ngIf="loading" class="text-center py-5"><div class="spinner-border"></div></div>
